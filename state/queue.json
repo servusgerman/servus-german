@@ -2327,31 +2327,35 @@
  "day40-video|tiktok": {
   "buffer_id": "6b181c80efaf603a21ca41c7",
   "due": "2026-12-12T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "tiktok",
   "created": "2026-12-08T15:04:32.000Z",
   "metrics": {
    "reactions": 0,
    "comments": 0,
    "engagementRate": 0,
-   "views": 0,
+   "views": 29,
    "shares": 0,
    "reach": 0,
-   "totalTimeWatched": 0,
-   "averageTimeWatched": 0
-  }
+   "totalTimeWatched": 0.82,
+   "averageTimeWatched": 3.57
+  },
+  "sent": "2026-12-12T17:07:01.330Z",
+  "link": "https://tiktok.com/@servus.german/video/7718464862099197223"
  },
  "day40-video|instagram": {
   "buffer_id": "6b181c80efaf603a21ca4252",
   "due": "2026-12-12T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "instagram",
-  "created": "2026-12-08T15:04:33.000Z"
+  "created": "2026-12-08T15:04:33.000Z",
+  "sent": "2026-12-12T17:12:37.090Z",
+  "link": "https://www.instagram.com/reel/Dg2zogvSpKE/"
  },
  "day40-video|youtube": {
   "buffer_id": "6b181c81efaf603a21ca42d0",
   "due": "2026-12-12T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "youtube",
   "created": "2026-12-08T15:04:33.000Z",
   "metrics": {
@@ -2359,7 +2363,9 @@
    "comments": 0,
    "engagementRate": 0,
    "views": 0
-  }
+  },
+  "sent": "2026-12-12T17:05:35.400Z",
+  "link": "https://www.youtube.com/shorts/yAkd0aerZdg"
  },
  "day41-carousel|instagram": {
   "buffer_id": "6b181c823ae66cad92866501",
@@ -2599,7 +2605,17 @@
   "due": "2026-12-18T17:00:00.000Z",
   "status": "scheduled",
   "platform": "tiktok",
-  "created": "2026-12-11T23:45:07.000Z"
+  "created": "2026-12-11T23:45:07.000Z",
+  "metrics": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0,
+   "shares": 0,
+   "reach": 0,
+   "totalTimeWatched": 0,
+   "averageTimeWatched": 0
+  }
  },
  "day46-video|instagram": {
   "buffer_id": "6b1c8b03eb81417f37dc3f2b",
@@ -2613,6 +2629,33 @@
   "due": "2026-12-18T17:00:00.000Z",
   "status": "scheduled",
   "platform": "youtube",
-  "created": "2026-12-11T23:45:08.000Z"
+  "created": "2026-12-11T23:45:08.000Z",
+  "metrics": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0
+  }
+ },
+ "day47-carousel|instagram": {
+  "buffer_id": "6b1dcad5669944ad5ffc97c0",
+  "due": "2026-12-19T11:30:00.000Z",
+  "status": "scheduled",
+  "platform": "instagram",
+  "created": "2026-12-12T22:29:41.000Z"
+ },
+ "day47-carousel|tiktok": {
+  "buffer_id": "6b1dcad6e4127730e187be04",
+  "due": "2026-12-19T11:30:00.000Z",
+  "status": "scheduled",
+  "platform": "tiktok",
+  "created": "2026-12-12T22:29:42.000Z"
+ },
+ "day47-video|youtube": {
+  "buffer_id": "6b1dcad6bc9ba00e328fed6a",
+  "due": "2026-12-19T17:00:00.000Z",
+  "status": "scheduled",
+  "platform": "youtube",
+  "created": "2026-12-12T22:29:42.000Z"
  }
 }
