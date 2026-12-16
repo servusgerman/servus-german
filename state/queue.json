@@ -2536,31 +2536,45 @@
  "day44-carousel|instagram": {
   "buffer_id": "6b19c70bfc2463bb7bc276c7",
   "due": "2026-12-16T11:30:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "instagram",
-  "created": "2026-12-09T21:24:27.000Z"
+  "created": "2026-12-09T21:24:27.000Z",
+  "sent": "2026-12-16T11:34:01.113Z",
+  "link": "https://www.instagram.com/p/DhAgZJLlJil/",
+  "metrics": {
+   "reactions": 1,
+   "comments": 0,
+   "engagementRate": 100,
+   "views": 2,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "reach": 1
+  }
  },
  "day44-carousel|tiktok": {
   "buffer_id": "6b19c70c74b9be563c3033f5",
   "due": "2026-12-16T11:30:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "tiktok",
   "created": "2026-12-09T21:24:28.000Z",
   "metrics": {
    "reactions": 0,
    "comments": 0,
    "engagementRate": 0,
-   "views": 0,
+   "views": 91,
    "shares": 0,
    "reach": 0,
-   "totalTimeWatched": 0,
-   "averageTimeWatched": 0
-  }
+   "totalTimeWatched": 3.95,
+   "averageTimeWatched": 2.74
+  },
+  "sent": "2026-12-16T11:33:26.281Z",
+  "link": "https://tiktok.com/@servus.german/video/7719863072143314215"
  },
  "day44-video|youtube": {
   "buffer_id": "6b19c70d7643e7e67e365227",
   "due": "2026-12-16T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "youtube",
   "created": "2026-12-09T21:24:29.000Z",
   "metrics": {
@@ -2568,12 +2582,14 @@
    "comments": 0,
    "engagementRate": 0,
    "views": 0
-  }
+  },
+  "sent": "2026-12-16T17:10:57.457Z",
+  "link": "https://www.youtube.com/shorts/w6XidHJqVGM"
  },
  "day44-video|tiktok": {
   "buffer_id": "6b1b3129ffb008d725881fbc",
   "due": "2026-12-16T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "tiktok",
   "created": "2026-12-10T23:09:29.000Z",
   "metrics": {
@@ -2585,14 +2601,18 @@
    "reach": 0,
    "totalTimeWatched": 0,
    "averageTimeWatched": 0
-  }
+  },
+  "sent": "2026-12-16T17:11:58.909Z",
+  "link": "https://tiktok.com/@servus.german/video/7719950408763985191"
  },
  "day44-video|instagram": {
   "buffer_id": "6b1b312a5731822981829985",
   "due": "2026-12-16T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "instagram",
-  "created": "2026-12-10T23:09:30.000Z"
+  "created": "2026-12-10T23:09:30.000Z",
+  "sent": "2026-12-16T17:16:58.741Z",
+  "link": "https://www.instagram.com/reel/DhBHTbIh5Ha/"
  },
  "day45-video|tiktok": {
   "buffer_id": "6b1b312bfb84a69829efe783",
@@ -2815,13 +2835,64 @@
   "due": "2026-12-22T11:30:00.000Z",
   "status": "scheduled",
   "platform": "tiktok",
-  "created": "2026-12-16T02:29:11.000Z"
+  "created": "2026-12-16T02:29:11.000Z",
+  "metrics": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0,
+   "shares": 0,
+   "reach": 0,
+   "totalTimeWatched": 0,
+   "averageTimeWatched": 0
+  }
  },
  "day50-video|youtube": {
   "buffer_id": "6b21f77811a78920f85dfe21",
   "due": "2026-12-22T17:00:00.000Z",
   "status": "scheduled",
   "platform": "youtube",
-  "created": "2026-12-16T02:29:12.000Z"
+  "created": "2026-12-16T02:29:12.000Z",
+  "metrics": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0
+  }
+ },
+ "day50-video|tiktok": {
+  "buffer_id": "6b22c978f904783f66775633",
+  "due": "2026-12-22T17:00:00.000Z",
+  "status": "scheduled",
+  "platform": "tiktok",
+  "created": "2026-12-16T17:25:12.000Z"
+ },
+ "day50-video|instagram": {
+  "buffer_id": "6b22c978830846c501988b09",
+  "due": "2026-12-22T17:00:00.000Z",
+  "status": "scheduled",
+  "platform": "instagram",
+  "created": "2026-12-16T17:25:12.000Z"
+ },
+ "day51-video|tiktok": {
+  "buffer_id": "6b22c9795bcc460092e8ca65",
+  "due": "2026-12-23T17:00:00.000Z",
+  "status": "scheduled",
+  "platform": "tiktok",
+  "created": "2026-12-16T17:25:13.000Z"
+ },
+ "day51-video|instagram": {
+  "buffer_id": "6b22c97af904783f667758a4",
+  "due": "2026-12-23T17:00:00.000Z",
+  "status": "scheduled",
+  "platform": "instagram",
+  "created": "2026-12-16T17:25:14.000Z"
+ },
+ "day51-video|youtube": {
+  "buffer_id": "6b22c97b5bcc460092e8caa0",
+  "due": "2026-12-23T17:00:00.000Z",
+  "status": "scheduled",
+  "platform": "youtube",
+  "created": "2026-12-16T17:25:15.000Z"
  }
 }
