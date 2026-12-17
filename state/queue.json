@@ -2617,7 +2617,7 @@
  "day45-video|tiktok": {
   "buffer_id": "6b1b312bfb84a69829efe783",
   "due": "2026-12-17T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "tiktok",
   "created": "2026-12-10T23:09:31.000Z",
   "metrics": {
@@ -2629,19 +2629,23 @@
    "reach": 0,
    "totalTimeWatched": 0,
    "averageTimeWatched": 0
-  }
+  },
+  "sent": "2026-12-17T17:12:29.879Z",
+  "link": "https://tiktok.com/@servus.german/video/7720321620832816417"
  },
  "day45-video|instagram": {
   "buffer_id": "6b1b312bfb84a69829efe785",
   "due": "2026-12-17T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "instagram",
-  "created": "2026-12-10T23:09:31.000Z"
+  "created": "2026-12-10T23:09:31.000Z",
+  "sent": "2026-12-17T17:18:51.478Z",
+  "link": "https://www.instagram.com/reel/DhDsCZDKrh0/"
  },
  "day45-video|youtube": {
   "buffer_id": "6b1b312c530e41ba4fe041a9",
   "due": "2026-12-17T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "error",
   "platform": "youtube",
   "created": "2026-12-10T23:09:32.000Z",
   "metrics": {
@@ -2649,7 +2653,8 @@
    "comments": 0,
    "engagementRate": 0,
    "views": 0
-  }
+  },
+  "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
  },
  "day46-video|tiktok": {
   "buffer_id": "6b1c8b03e4127730e12e0cdd",
@@ -2920,5 +2925,26 @@
    "engagementRate": 0,
    "views": 0
   }
+ },
+ "day52-video|tiktok": {
+  "buffer_id": "6b24485901f7744e66724def",
+  "due": "2026-12-24T17:00:00.000Z",
+  "status": "scheduled",
+  "platform": "tiktok",
+  "created": "2026-12-17T20:38:49.000Z"
+ },
+ "day52-video|instagram": {
+  "buffer_id": "6b24485a01f7744e66724df0",
+  "due": "2026-12-24T17:00:00.000Z",
+  "status": "scheduled",
+  "platform": "instagram",
+  "created": "2026-12-17T20:38:50.000Z"
+ },
+ "day52-video|youtube": {
+  "buffer_id": "6b24485aa03ad80393552747",
+  "due": "2026-12-24T17:00:00.000Z",
+  "status": "scheduled",
+  "platform": "youtube",
+  "created": "2026-12-17T20:38:50.000Z"
  }
 }
