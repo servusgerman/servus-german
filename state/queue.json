@@ -2659,7 +2659,7 @@
  "day46-video|tiktok": {
   "buffer_id": "6b1c8b03e4127730e12e0cdd",
   "due": "2026-12-18T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "tiktok",
   "created": "2026-12-11T23:45:07.000Z",
   "metrics": {
@@ -2671,19 +2671,23 @@
    "reach": 0,
    "totalTimeWatched": 0,
    "averageTimeWatched": 0
-  }
+  },
+  "sent": "2026-12-18T17:14:06.578Z",
+  "link": "https://tiktok.com/@servus.german/video/7720693099382492455"
  },
  "day46-video|instagram": {
   "buffer_id": "6b1c8b03eb81417f37dc3f2b",
   "due": "2026-12-18T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "instagram",
-  "created": "2026-12-11T23:45:07.000Z"
+  "created": "2026-12-11T23:45:07.000Z",
+  "sent": "2026-12-18T17:16:00.839Z",
+  "link": "https://www.instagram.com/reel/DhGQvC7B6ke/"
  },
  "day46-video|youtube": {
   "buffer_id": "6b1c8b04bc9ba00e32377931",
   "due": "2026-12-18T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "youtube",
   "created": "2026-12-11T23:45:08.000Z",
   "metrics": {
@@ -2691,7 +2695,9 @@
    "comments": 0,
    "engagementRate": 0,
    "views": 0
-  }
+  },
+  "sent": "2026-12-18T17:12:17.476Z",
+  "link": "https://www.youtube.com/shorts/TRyH0j5PXas"
  },
  "day47-carousel|instagram": {
   "buffer_id": "6b1dcad5669944ad5ffc97c0",
@@ -2962,5 +2968,26 @@
    "engagementRate": 0,
    "views": 0
   }
+ },
+ "day53-carousel|instagram": {
+  "buffer_id": "6b2599c4025ce1998cb5f813",
+  "due": "2026-12-25T11:30:00.000Z",
+  "status": "scheduled",
+  "platform": "instagram",
+  "created": "2026-12-18T20:38:28.000Z"
+ },
+ "day53-carousel|tiktok": {
+  "buffer_id": "6b2599c556327681b0c06cff",
+  "due": "2026-12-25T11:30:00.000Z",
+  "status": "scheduled",
+  "platform": "tiktok",
+  "created": "2026-12-18T20:38:29.000Z"
+ },
+ "day53-video|youtube": {
+  "buffer_id": "6b2599c6bbeddcdd50495eeb",
+  "due": "2026-12-25T17:00:00.000Z",
+  "status": "scheduled",
+  "platform": "youtube",
+  "created": "2026-12-18T20:38:30.000Z"
  }
 }
