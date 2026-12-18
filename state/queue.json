@@ -2931,7 +2931,17 @@
   "due": "2026-12-24T17:00:00.000Z",
   "status": "scheduled",
   "platform": "tiktok",
-  "created": "2026-12-17T20:38:49.000Z"
+  "created": "2026-12-17T20:38:49.000Z",
+  "metrics": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0,
+   "shares": 0,
+   "reach": 0,
+   "totalTimeWatched": 0,
+   "averageTimeWatched": 0
+  }
  },
  "day52-video|instagram": {
   "buffer_id": "6b24485a01f7744e66724df0",
@@ -2945,6 +2955,12 @@
   "due": "2026-12-24T17:00:00.000Z",
   "status": "scheduled",
   "platform": "youtube",
-  "created": "2026-12-17T20:38:50.000Z"
+  "created": "2026-12-17T20:38:50.000Z",
+  "metrics": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0
+  }
  }
 }
