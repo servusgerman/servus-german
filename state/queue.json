@@ -2702,14 +2702,16 @@
  "day47-carousel|instagram": {
   "buffer_id": "6b1dcad5669944ad5ffc97c0",
   "due": "2026-12-19T11:30:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "instagram",
-  "created": "2026-12-12T22:29:41.000Z"
+  "created": "2026-12-12T22:29:41.000Z",
+  "sent": "2026-12-19T11:33:13.520Z",
+  "link": "https://www.instagram.com/p/DhIOrvuG6cR/"
  },
  "day47-carousel|tiktok": {
   "buffer_id": "6b1dcad6e4127730e187be04",
   "due": "2026-12-19T11:30:00.000Z",
-  "status": "scheduled",
+  "status": "error",
   "platform": "tiktok",
   "created": "2026-12-12T22:29:42.000Z",
   "metrics": {
@@ -2721,7 +2723,8 @@
    "reach": 0,
    "totalTimeWatched": 0,
    "averageTimeWatched": 0
-  }
+  },
+  "error": "An unknown error has occurred. Please retry the post again, and get in touch if this persists."
  },
  "day47-video|youtube": {
   "buffer_id": "6b1dcad6bc9ba00e328fed6a",
@@ -2981,13 +2984,43 @@
   "due": "2026-12-25T11:30:00.000Z",
   "status": "scheduled",
   "platform": "tiktok",
-  "created": "2026-12-18T20:38:29.000Z"
+  "created": "2026-12-18T20:38:29.000Z",
+  "metrics": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0,
+   "shares": 0,
+   "reach": 0,
+   "totalTimeWatched": 0,
+   "averageTimeWatched": 0
+  }
  },
  "day53-video|youtube": {
   "buffer_id": "6b2599c6bbeddcdd50495eeb",
   "due": "2026-12-25T17:00:00.000Z",
   "status": "scheduled",
   "platform": "youtube",
-  "created": "2026-12-18T20:38:30.000Z"
+  "created": "2026-12-18T20:38:30.000Z",
+  "metrics": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0
+  }
+ },
+ "day53-video|tiktok": {
+  "buffer_id": "6b26798ed0c4ec9f2a5de3d9",
+  "due": "2026-12-25T17:00:00.000Z",
+  "status": "scheduled",
+  "platform": "tiktok",
+  "created": "2026-12-19T12:33:19.000Z"
+ },
+ "day53-video|instagram": {
+  "buffer_id": "6b26798fb69b913abbc66771",
+  "due": "2026-12-25T17:00:00.000Z",
+  "status": "scheduled",
+  "platform": "instagram",
+  "created": "2026-12-19T12:33:19.000Z"
  }
 }
