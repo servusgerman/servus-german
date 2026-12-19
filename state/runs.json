@@ -1,5 +1,24 @@
 [
  {
+  "started": "2026-12-19T19:53:39.000Z",
+  "created": 3,
+  "updated": 3,
+  "errors": [],
+  "warnings": [],
+  "dry_run": false,
+  "pages_base": "https://servusgerman.github.io/servus-german/",
+  "org": "My organization",
+  "channels": {
+   "youtube": "Servus German",
+   "instagram": "servus.german",
+   "tiktok": "servus.german"
+  },
+  "content_until": "2027-01-01T17:00:00.000Z",
+  "api_calls": 7,
+  "finished": "2026-12-19T19:53:44.000Z",
+  "ok": true
+ },
+ {
   "started": "2026-12-19T12:33:17.000Z",
   "created": 2,
   "updated": 2,
@@ -464,19 +483,6 @@
   "dry_run": false,
   "pages_base": "https://servusgerman.github.io/servus-german/",
   "finished": "2026-11-28T15:41:57.000Z",
-  "ok": false
- },
- {
-  "started": "2026-11-27T16:50:05.000Z",
-  "created": 0,
-  "updated": 0,
-  "errors": [
-   "Buffer login failed: HTTP 401: {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
-  ],
-  "warnings": [],
-  "dry_run": false,
-  "pages_base": "https://servusgerman.github.io/servus-german/",
-  "finished": "2026-11-27T16:50:05.000Z",
   "ok": false
  }
 ]
