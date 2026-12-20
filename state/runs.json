@@ -1,5 +1,26 @@
 [
  {
+  "started": "2026-12-20T20:11:29.000Z",
+  "created": 2,
+  "updated": 3,
+  "errors": [
+   "day55-video|tiktok: Invalid post: Video could not be read from its URL."
+  ],
+  "warnings": [],
+  "dry_run": false,
+  "pages_base": "https://servusgerman.github.io/servus-german/",
+  "org": "My organization",
+  "channels": {
+   "youtube": "Servus German",
+   "instagram": "servus.german",
+   "tiktok": "servus.german"
+  },
+  "content_until": "2027-01-01T17:00:00.000Z",
+  "api_calls": 8,
+  "finished": "2026-12-20T20:11:31.000Z",
+  "ok": false
+ },
+ {
   "started": "2026-12-20T12:39:25.000Z",
   "created": 0,
   "updated": 0,
@@ -476,19 +497,6 @@
   "dry_run": false,
   "pages_base": "https://servusgerman.github.io/servus-german/",
   "finished": "2026-11-29T15:42:43.000Z",
-  "ok": false
- },
- {
-  "started": "2026-11-28T22:31:32.000Z",
-  "created": 0,
-  "updated": 0,
-  "errors": [
-   "Buffer login failed: HTTP 401: {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
-  ],
-  "warnings": [],
-  "dry_run": false,
-  "pages_base": "https://servusgerman.github.io/servus-german/",
-  "finished": "2026-11-28T22:31:32.000Z",
   "ok": false
  }
 ]

@@ -2771,7 +2771,7 @@
  "day48-video|tiktok": {
   "buffer_id": "6b1f14e7cc218f1d97ce3ae3",
   "due": "2026-12-20T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "tiktok",
   "created": "2026-12-13T21:57:59.000Z",
   "metrics": {
@@ -2783,19 +2783,23 @@
    "reach": 0,
    "totalTimeWatched": 0,
    "averageTimeWatched": 0
-  }
+  },
+  "sent": "2026-12-20T17:07:58.720Z",
+  "link": "https://tiktok.com/@servus.german/video/7721433894263754017"
  },
  "day48-video|instagram": {
   "buffer_id": "6b1f14e74e5641fbcce98af4",
   "due": "2026-12-20T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "instagram",
-  "created": "2026-12-13T21:57:59.000Z"
+  "created": "2026-12-13T21:57:59.000Z",
+  "sent": "2026-12-20T17:14:14.044Z",
+  "link": "https://www.instagram.com/reel/DhLZ_8LBsZY/"
  },
  "day48-video|youtube": {
   "buffer_id": "6b1f14e8409ff95798965764",
   "due": "2026-12-20T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "youtube",
   "created": "2026-12-13T21:58:00.000Z",
   "metrics": {
@@ -2803,7 +2807,9 @@
    "comments": 0,
    "engagementRate": 0,
    "views": 0
-  }
+  },
+  "sent": "2026-12-20T17:06:48.829Z",
+  "link": "https://www.youtube.com/shorts/lIdoEk-Tlvc"
  },
  "day49-video|tiktok": {
   "buffer_id": "6b20a2578f61f5c2da47f4ef",
@@ -3074,5 +3080,25 @@
    "engagementRate": 0,
    "views": 0
   }
+ },
+ "day55-video|tiktok": {
+  "due": "2026-12-27T17:00:00.000Z",
+  "status": "failed_to_create",
+  "platform": "tiktok",
+  "error": "Invalid post: Video could not be read from its URL."
+ },
+ "day55-video|instagram": {
+  "buffer_id": "6b283673544619e16035ad55",
+  "due": "2026-12-27T17:00:00.000Z",
+  "status": "scheduled",
+  "platform": "instagram",
+  "created": "2026-12-20T20:11:31.000Z"
+ },
+ "day55-video|youtube": {
+  "buffer_id": "6b283673c7a6e541bd5fe7f6",
+  "due": "2026-12-27T17:00:00.000Z",
+  "status": "scheduled",
+  "platform": "youtube",
+  "created": "2026-12-20T20:11:31.000Z"
  }
 }
