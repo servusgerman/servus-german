@@ -3043,7 +3043,17 @@
   "due": "2026-12-26T17:00:00.000Z",
   "status": "scheduled",
   "platform": "tiktok",
-  "created": "2026-12-19T19:53:43.000Z"
+  "created": "2026-12-19T19:53:43.000Z",
+  "metrics": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0,
+   "shares": 0,
+   "reach": 0,
+   "totalTimeWatched": 0,
+   "averageTimeWatched": 0
+  }
  },
  "day54-video|instagram": {
   "buffer_id": "6b26e0c7cdca2b4c2a354c06",
@@ -3057,6 +3067,12 @@
   "due": "2026-12-26T17:00:00.000Z",
   "status": "scheduled",
   "platform": "youtube",
-  "created": "2026-12-19T19:53:44.000Z"
+  "created": "2026-12-19T19:53:44.000Z",
+  "metrics": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0
+  }
  }
 }
