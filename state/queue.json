@@ -2531,7 +2531,7 @@
    "engagementRate": 0,
    "views": 0
   },
-  "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+  "error": "This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel."
  },
  "day44-carousel|instagram": {
   "buffer_id": "6b19c70bfc2463bb7bc276c7",
@@ -2654,7 +2654,7 @@
    "engagementRate": 0,
    "views": 0
   },
-  "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+  "error": "This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel."
  },
  "day46-video|tiktok": {
   "buffer_id": "6b1c8b03e4127730e12e0cdd",
@@ -2738,7 +2738,7 @@
    "engagementRate": 0,
    "views": 0
   },
-  "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+  "error": "This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel."
  },
  "day47-video|tiktok": {
   "buffer_id": "6b1f14e65f81751efe30ed3a",
@@ -3082,10 +3082,11 @@
   }
  },
  "day55-video|tiktok": {
+  "buffer_id": "6b294aa18af02cd4f30e2039",
   "due": "2026-12-27T17:00:00.000Z",
-  "status": "failed_to_create",
+  "status": "scheduled",
   "platform": "tiktok",
-  "error": "Invalid post: Video could not be read from its URL."
+  "created": "2026-12-21T15:49:53.000Z"
  },
  "day55-video|instagram": {
   "buffer_id": "6b283673544619e16035ad55",
@@ -3099,6 +3100,12 @@
   "due": "2026-12-27T17:00:00.000Z",
   "status": "scheduled",
   "platform": "youtube",
-  "created": "2026-12-20T20:11:31.000Z"
+  "created": "2026-12-20T20:11:31.000Z",
+  "metrics": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0
+  }
  }
 }
