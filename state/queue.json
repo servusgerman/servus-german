@@ -2928,7 +2928,7 @@
  "day51-video|tiktok": {
   "buffer_id": "6b22c9795bcc460092e8ca65",
   "due": "2026-12-23T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "tiktok",
   "created": "2026-12-16T17:25:13.000Z",
   "metrics": {
@@ -2940,19 +2940,23 @@
    "reach": 0,
    "totalTimeWatched": 0,
    "averageTimeWatched": 0
-  }
+  },
+  "sent": "2026-12-23T17:10:34.655Z",
+  "link": "https://tiktok.com/@servus.german/video/7722547902345661735"
  },
  "day51-video|instagram": {
   "buffer_id": "6b22c97af904783f667758a4",
   "due": "2026-12-23T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "instagram",
-  "created": "2026-12-16T17:25:14.000Z"
+  "created": "2026-12-16T17:25:14.000Z",
+  "sent": "2026-12-23T17:23:50.150Z",
+  "link": "https://www.instagram.com/reel/DhTJF_xCsKI/"
  },
  "day51-video|youtube": {
   "buffer_id": "6b22c97b5bcc460092e8caa0",
   "due": "2026-12-23T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "youtube",
   "created": "2026-12-16T17:25:15.000Z",
   "metrics": {
@@ -2960,7 +2964,9 @@
    "comments": 0,
    "engagementRate": 0,
    "views": 0
-  }
+  },
+  "sent": "2026-12-23T17:09:48.566Z",
+  "link": "https://www.youtube.com/shorts/kWrkJ0NvTzE"
  },
  "day52-video|tiktok": {
   "buffer_id": "6b24485901f7744e66724def",
@@ -3231,5 +3237,26 @@
    "engagementRate": 0,
    "views": 0
   }
+ },
+ "day58-video|tiktok": {
+  "buffer_id": "6b2c3c062880381f19150045",
+  "due": "2026-12-30T17:00:00.000Z",
+  "status": "scheduled",
+  "platform": "tiktok",
+  "created": "2026-12-23T21:24:22.000Z"
+ },
+ "day58-video|instagram": {
+  "buffer_id": "6b2c3c0719ced2050a717113",
+  "due": "2026-12-30T17:00:00.000Z",
+  "status": "scheduled",
+  "platform": "instagram",
+  "created": "2026-12-23T21:24:23.000Z"
+ },
+ "day58-video|youtube": {
+  "buffer_id": "6b2c3c070af4bcbb6263cfaf",
+  "due": "2026-12-30T17:00:00.000Z",
+  "status": "scheduled",
+  "platform": "youtube",
+  "created": "2026-12-23T21:24:23.000Z"
  }
 }
