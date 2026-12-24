@@ -3243,7 +3243,17 @@
   "due": "2026-12-30T17:00:00.000Z",
   "status": "scheduled",
   "platform": "tiktok",
-  "created": "2026-12-23T21:24:22.000Z"
+  "created": "2026-12-23T21:24:22.000Z",
+  "metrics": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0,
+   "shares": 0,
+   "reach": 0,
+   "totalTimeWatched": 0,
+   "averageTimeWatched": 0
+  }
  },
  "day58-video|instagram": {
   "buffer_id": "6b2c3c0719ced2050a717113",
@@ -3257,6 +3267,12 @@
   "due": "2026-12-30T17:00:00.000Z",
   "status": "scheduled",
   "platform": "youtube",
-  "created": "2026-12-23T21:24:23.000Z"
+  "created": "2026-12-23T21:24:23.000Z",
+  "metrics": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0
+  }
  }
 }
