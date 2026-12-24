@@ -2971,7 +2971,7 @@
  "day52-video|tiktok": {
   "buffer_id": "6b24485901f7744e66724def",
   "due": "2026-12-24T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "tiktok",
   "created": "2026-12-17T20:38:49.000Z",
   "metrics": {
@@ -2983,19 +2983,23 @@
    "reach": 0,
    "totalTimeWatched": 0,
    "averageTimeWatched": 0
-  }
+  },
+  "sent": "2026-12-24T17:10:13.094Z",
+  "link": "https://tiktok.com/@servus.german/video/7722918683047234855"
  },
  "day52-video|instagram": {
   "buffer_id": "6b24485a01f7744e66724df0",
   "due": "2026-12-24T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "instagram",
-  "created": "2026-12-17T20:38:50.000Z"
+  "created": "2026-12-17T20:38:50.000Z",
+  "sent": "2026-12-24T17:17:49.329Z",
+  "link": "https://www.instagram.com/reel/DhVtfw7zSdQ/"
  },
  "day52-video|youtube": {
   "buffer_id": "6b24485aa03ad80393552747",
   "due": "2026-12-24T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "youtube",
   "created": "2026-12-17T20:38:50.000Z",
   "metrics": {
@@ -3003,7 +3007,9 @@
    "comments": 0,
    "engagementRate": 0,
    "views": 0
-  }
+  },
+  "sent": "2026-12-24T17:08:25.847Z",
+  "link": "https://www.youtube.com/shorts/-rAbyQFIH5g"
  },
  "day53-carousel|instagram": {
   "buffer_id": "6b2599c4025ce1998cb5f813",
@@ -3274,5 +3280,26 @@
    "engagementRate": 0,
    "views": 0
   }
+ },
+ "day59-carousel|instagram": {
+  "buffer_id": "6b2d8ccf17c09749fe2035e9",
+  "due": "2026-12-31T11:30:00.000Z",
+  "status": "scheduled",
+  "platform": "instagram",
+  "created": "2026-12-24T21:21:20.000Z"
+ },
+ "day59-carousel|tiktok": {
+  "buffer_id": "6b2d8cd07d6a8c0c2296214b",
+  "due": "2026-12-31T11:30:00.000Z",
+  "status": "scheduled",
+  "platform": "tiktok",
+  "created": "2026-12-24T21:21:21.000Z"
+ },
+ "day59-video|youtube": {
+  "buffer_id": "6b2d8cd1855b5306310f224a",
+  "due": "2026-12-31T17:00:00.000Z",
+  "status": "scheduled",
+  "platform": "youtube",
+  "created": "2026-12-24T21:21:22.000Z"
  }
 }
