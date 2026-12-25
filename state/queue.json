@@ -3014,14 +3014,16 @@
  "day53-carousel|instagram": {
   "buffer_id": "6b2599c4025ce1998cb5f813",
   "due": "2026-12-25T11:30:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "instagram",
-  "created": "2026-12-18T20:38:28.000Z"
+  "created": "2026-12-18T20:38:28.000Z",
+  "sent": "2026-12-25T11:33:52.657Z",
+  "link": "https://www.instagram.com/p/DhXreKkmz7k/"
  },
  "day53-carousel|tiktok": {
   "buffer_id": "6b2599c556327681b0c06cff",
   "due": "2026-12-25T11:30:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "tiktok",
   "created": "2026-12-18T20:38:29.000Z",
   "metrics": {
@@ -3033,7 +3035,9 @@
    "reach": 0,
    "totalTimeWatched": 0,
    "averageTimeWatched": 0
-  }
+  },
+  "sent": "2026-12-25T11:33:25.536Z",
+  "link": "https://tiktok.com/@servus.german/video/7723202856701938977"
  },
  "day53-video|youtube": {
   "buffer_id": "6b2599c6bbeddcdd50495eeb",
@@ -3293,13 +3297,43 @@
   "due": "2026-12-31T11:30:00.000Z",
   "status": "scheduled",
   "platform": "tiktok",
-  "created": "2026-12-24T21:21:21.000Z"
+  "created": "2026-12-24T21:21:21.000Z",
+  "metrics": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0,
+   "shares": 0,
+   "reach": 0,
+   "totalTimeWatched": 0,
+   "averageTimeWatched": 0
+  }
  },
  "day59-video|youtube": {
   "buffer_id": "6b2d8cd1855b5306310f224a",
   "due": "2026-12-31T17:00:00.000Z",
   "status": "scheduled",
   "platform": "youtube",
-  "created": "2026-12-24T21:21:22.000Z"
+  "created": "2026-12-24T21:21:22.000Z",
+  "metrics": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0
+  }
+ },
+ "day59-video|tiktok": {
+  "buffer_id": "6b2e77ef1190b2fe849c07d6",
+  "due": "2026-12-31T17:00:00.000Z",
+  "status": "scheduled",
+  "platform": "tiktok",
+  "created": "2026-12-25T14:04:31.000Z"
+ },
+ "day59-video|instagram": {
+  "buffer_id": "6b2e77f020526577bb5db6fe",
+  "due": "2026-12-31T17:00:00.000Z",
+  "status": "scheduled",
+  "platform": "instagram",
+  "created": "2026-12-25T14:04:32.000Z"
  }
 }
