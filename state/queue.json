@@ -3085,7 +3085,7 @@
  "day54-video|tiktok": {
   "buffer_id": "6b26e0c7544619e160ba501f",
   "due": "2026-12-26T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "tiktok",
   "created": "2026-12-19T19:53:43.000Z",
   "metrics": {
@@ -3097,27 +3097,33 @@
    "reach": 0,
    "totalTimeWatched": 0,
    "averageTimeWatched": 0
-  }
+  },
+  "sent": "2026-12-26T17:10:24.443Z",
+  "link": "https://tiktok.com/@servus.german/video/7723660912640462113"
  },
  "day54-video|instagram": {
   "buffer_id": "6b26e0c7cdca2b4c2a354c06",
   "due": "2026-12-26T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "instagram",
-  "created": "2026-12-19T19:53:43.000Z"
+  "created": "2026-12-19T19:53:43.000Z",
+  "sent": "2026-12-26T17:18:51.744Z",
+  "link": "https://www.instagram.com/reel/Dha3Q2aB_Na/"
  },
  "day54-video|youtube": {
   "buffer_id": "6b26e0c8cdca2b4c2a354c08",
   "due": "2026-12-26T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "youtube",
   "created": "2026-12-19T19:53:44.000Z",
   "metrics": {
    "reactions": 0,
    "comments": 0,
    "engagementRate": 0,
-   "views": 0
-  }
+   "views": 3
+  },
+  "sent": "2026-12-26T17:08:07.247Z",
+  "link": "https://www.youtube.com/shorts/jxKPHKJy0ms"
  },
  "day55-video|tiktok": {
   "buffer_id": "6b294aa18af02cd4f30e2039",
