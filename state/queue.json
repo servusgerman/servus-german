@@ -3171,14 +3171,26 @@
  "day56-carousel|instagram": {
   "buffer_id": "6b29b13acc5be11480f952bb",
   "due": "2026-12-28T11:30:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "instagram",
-  "created": "2026-12-21T23:07:38.000Z"
+  "created": "2026-12-21T23:07:38.000Z",
+  "sent": "2026-12-28T11:35:29.811Z",
+  "link": "https://www.instagram.com/p/DhfaGBXkfKm/",
+  "metrics": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 2,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "reach": 1
+  }
  },
  "day56-carousel|tiktok": {
   "buffer_id": "6b29b13b14f5e292b1506027",
   "due": "2026-12-28T11:30:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "tiktok",
   "created": "2026-12-21T23:07:39.000Z",
   "metrics": {
@@ -3190,7 +3202,9 @@
    "reach": 0,
    "totalTimeWatched": 0,
    "averageTimeWatched": 0
-  }
+  },
+  "sent": "2026-12-28T11:33:57.214Z",
+  "link": "https://tiktok.com/@servus.german/video/7724316230806490407"
  },
  "day56-video|youtube": {
   "buffer_id": "6b29b13ccc5be11480f95414",
