@@ -3263,7 +3263,7 @@
  "day57-video|tiktok": {
   "buffer_id": "6b2aed06a7f3c175859339cc",
   "due": "2026-12-29T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "tiktok",
   "created": "2026-12-22T21:35:02.000Z",
   "metrics": {
@@ -3275,19 +3275,23 @@
    "reach": 0,
    "totalTimeWatched": 0,
    "averageTimeWatched": 0
-  }
+  },
+  "sent": "2026-12-29T17:12:34.097Z",
+  "link": "https://tiktok.com/@servus.german/video/7724774871292464423"
  },
  "day57-video|instagram": {
   "buffer_id": "6b2aed0626d3a0dbe53fa185",
   "due": "2026-12-29T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "instagram",
-  "created": "2026-12-22T21:35:03.000Z"
+  "created": "2026-12-22T21:35:03.000Z",
+  "sent": "2026-12-29T17:25:22.951Z",
+  "link": "https://www.instagram.com/reel/DhimAUXBDeV/"
  },
  "day57-video|youtube": {
   "buffer_id": "6b2aed07a30292cd8323ad39",
   "due": "2026-12-29T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "error",
   "platform": "youtube",
   "created": "2026-12-22T21:35:03.000Z",
   "metrics": {
@@ -3295,7 +3299,8 @@
    "comments": 0,
    "engagementRate": 0,
    "views": 0
-  }
+  },
+  "error": "This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel."
  },
  "day58-video|tiktok": {
   "buffer_id": "6b2c3c062880381f19150045",
