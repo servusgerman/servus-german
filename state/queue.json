@@ -3305,31 +3305,46 @@
  "day58-video|tiktok": {
   "buffer_id": "6b2c3c062880381f19150045",
   "due": "2026-12-30T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "tiktok",
   "created": "2026-12-23T21:24:22.000Z",
   "metrics": {
-   "reactions": 0,
+   "reactions": 1,
    "comments": 0,
-   "engagementRate": 0,
-   "views": 0,
+   "engagementRate": 0.92,
+   "views": 109,
    "shares": 0,
    "reach": 0,
-   "totalTimeWatched": 0,
-   "averageTimeWatched": 0
-  }
+   "totalTimeWatched": 2.57,
+   "averageTimeWatched": 1.4
+  },
+  "sent": "2026-12-30T17:13:20.301Z",
+  "link": "https://tiktok.com/@servus.german/video/7725146187078192423"
  },
  "day58-video|instagram": {
   "buffer_id": "6b2c3c0719ced2050a717113",
   "due": "2026-12-30T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "instagram",
-  "created": "2026-12-23T21:24:23.000Z"
+  "created": "2026-12-23T21:24:23.000Z",
+  "sent": "2026-12-30T17:29:22.461Z",
+  "link": "https://www.instagram.com/reel/DhlLFNxpd_G/",
+  "metrics": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 8,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 0.81,
+   "averageTimeWatched": 8.11,
+   "reach": 5
+  }
  },
  "day58-video|youtube": {
   "buffer_id": "6b2c3c070af4bcbb6263cfaf",
   "due": "2026-12-30T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "error",
   "platform": "youtube",
   "created": "2026-12-23T21:24:23.000Z",
   "metrics": {
@@ -3337,7 +3352,8 @@
    "comments": 0,
    "engagementRate": 0,
    "views": 0
-  }
+  },
+  "error": "This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel."
  },
  "day59-carousel|instagram": {
   "buffer_id": "6b2d8ccf17c09749fe2035e9",
