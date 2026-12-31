@@ -3386,7 +3386,7 @@
  "day59-video|youtube": {
   "buffer_id": "6b2d8cd1855b5306310f224a",
   "due": "2026-12-31T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "error",
   "platform": "youtube",
   "created": "2026-12-24T21:21:22.000Z",
   "metrics": {
@@ -3394,12 +3394,13 @@
    "comments": 0,
    "engagementRate": 0,
    "views": 0
-  }
+  },
+  "error": "This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel."
  },
  "day59-video|tiktok": {
   "buffer_id": "6b2e77ef1190b2fe849c07d6",
   "due": "2026-12-31T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "tiktok",
   "created": "2026-12-25T14:04:31.000Z",
   "metrics": {
@@ -3411,14 +3412,29 @@
    "reach": 0,
    "totalTimeWatched": 0,
    "averageTimeWatched": 0
-  }
+  },
+  "sent": "2026-12-31T17:12:49.253Z",
+  "link": "https://tiktok.com/@servus.german/video/7725517144611441959"
  },
  "day59-video|instagram": {
   "buffer_id": "6b2e77f020526577bb5db6fe",
   "due": "2026-12-31T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "instagram",
-  "created": "2026-12-25T14:04:32.000Z"
+  "created": "2026-12-25T14:04:32.000Z",
+  "sent": "2026-12-31T17:26:50.333Z",
+  "link": "https://www.instagram.com/reel/DhnvuwrByMZ/",
+  "metrics": {
+   "reactions": 2,
+   "comments": 0,
+   "engagementRate": 4.05,
+   "views": 87,
+   "shares": 0,
+   "saves": 1,
+   "totalTimeWatched": 3.79,
+   "averageTimeWatched": 2.88,
+   "reach": 74
+  }
  },
  "day60-video|tiktok": {
   "buffer_id": "6b2edec573b72b98a4d6ed0c",
