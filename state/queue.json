@@ -3358,14 +3358,16 @@
  "day59-carousel|instagram": {
   "buffer_id": "6b2d8ccf17c09749fe2035e9",
   "due": "2026-12-31T11:30:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "instagram",
-  "created": "2026-12-24T21:21:20.000Z"
+  "created": "2026-12-24T21:21:20.000Z",
+  "sent": "2026-12-31T11:36:23.869Z",
+  "link": "https://www.instagram.com/p/DhnImFOG8V1/"
  },
  "day59-carousel|tiktok": {
   "buffer_id": "6b2d8cd07d6a8c0c2296214b",
   "due": "2026-12-31T11:30:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "tiktok",
   "created": "2026-12-24T21:21:21.000Z",
   "metrics": {
@@ -3377,7 +3379,9 @@
    "reach": 0,
    "totalTimeWatched": 0,
    "averageTimeWatched": 0
-  }
+  },
+  "sent": "2026-12-31T11:33:22.108Z",
+  "link": "https://tiktok.com/@servus.german/video/7725429514850864417"
  },
  "day59-video|youtube": {
   "buffer_id": "6b2d8cd1855b5306310f224a",
