@@ -3439,31 +3439,46 @@
  "day60-video|tiktok": {
   "buffer_id": "6b2edec573b72b98a4d6ed0c",
   "due": "2027-01-01T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "tiktok",
   "created": "2026-12-25T21:23:17.000Z",
   "metrics": {
-   "reactions": 0,
+   "reactions": 3,
    "comments": 0,
-   "engagementRate": 0,
-   "views": 0,
+   "engagementRate": 1.27,
+   "views": 236,
    "shares": 0,
    "reach": 0,
-   "totalTimeWatched": 0,
-   "averageTimeWatched": 0
-  }
+   "totalTimeWatched": 9.92,
+   "averageTimeWatched": 2.34
+  },
+  "sent": "2027-01-01T17:18:44.236Z",
+  "link": "https://tiktok.com/@servus.german/video/7725889748136414497"
  },
  "day60-video|instagram": {
   "buffer_id": "6b2edec5b240e18b87aac13d",
   "due": "2027-01-01T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "platform": "instagram",
-  "created": "2026-12-25T21:23:17.000Z"
+  "created": "2026-12-25T21:23:17.000Z",
+  "sent": "2027-01-01T17:25:31.365Z",
+  "link": "https://www.instagram.com/reel/DhqUYrzMALz/",
+  "metrics": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 4.84,
+   "views": 75,
+   "shares": 2,
+   "saves": 1,
+   "totalTimeWatched": 2.37,
+   "averageTimeWatched": 2.33,
+   "reach": 62
+  }
  },
  "day60-video|youtube": {
   "buffer_id": "6b2edec56a8dfd2bf7f08146",
   "due": "2027-01-01T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "error",
   "platform": "youtube",
   "created": "2026-12-25T21:23:18.000Z",
   "metrics": {
@@ -3471,6 +3486,7 @@
    "comments": 0,
    "engagementRate": 0,
    "views": 0
-  }
+  },
+  "error": "This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel."
  }
 }
